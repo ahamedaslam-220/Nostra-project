@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra</title>
+
+    <!-- google fonlt link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Gabarito:wght@400..900&family=Young+Serif&display=swap"
+        rel="stylesheet">
+
+    <!-- stylesheet link -->
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- Awesome font link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- Navbar section -->
+
+    <section class="navbar">
+
+        <div class="navbar-s1">
+
+            <h2>Nostra</h2>
+
+        </div>
+
+        <div class="navbar-s2">
+            <a href="#Home">Home</a>
+            <a href="#New Arrival">New Arrival</a>
+            <a href="#Most Wanted">Most Wanted</a>
+            <a href="collection.html">Collection</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="bar" id="menu-btn">
+            <i class="fa-solid fa-bars" style="color:  rgb(7, 7, 55);"></i>
+        </div>
+
+        <div class="side-navbar" id="side-navbar">
+
+            <a href="#Home">Home</a>
+            <a href="#New Arrival">New Arrival</a>
+            <a href="#Most Wanted">Most Wanted</a>
+            <a href="collection.html">Collection</a>
+            <a href="contact.html">Contact Us</a>
+            <p id="close-btn">X</p>
+        </div>
+
+    </section>  
+
+    <!-- slider section -->
+
+    <section class="slider" id="Home">
+
+        <div class="slider-img" id="sliders">
+
+            <img src="./Images/slider-1.jpg" alt="slider-1">
+            <!-- <img src="./Images/slider-2.jpeg" alt="slider-2">
+            <img src="./Images/slider-3.jpeg" alt="slider-3"> -->
+            <button class="arrow left" onclick="prevslide()">&#10094;</button>
+            <button class="arrow right" onclick="nextslide()">&#10095;</button>
+        </div>
+
+        <div class="slider-content_1">
+
+            <h1>Level Up Your Style With Our</h1>
+
+        </div>
+
+        <div class="slider-content_2">
+            <p>Summer Collections</p>
+            <button>Shop Now &rarr;</button>
+        </div>
+
+    </section>
+
+    <!-- Brand section -->
+
+    <section class="brand">
+
+        <div class="brand-title">
+            <h1>Brands</h1>
+        </div>
+
+        <div class="brand-section">
+
+            <div class="brand-s1">
+                <img src="./Images/brand-1.png" alt="brand-1">
+                <p>Adidas</p>
+            </div>
+
+            <div class="brand-s2">
+                <img src="./Images/brand-2.png" alt="brand-2">
+                <p>Venfield</p>
+            </div>
+
+            <div class="brand-s3">
+                <img src="./Images/brand-3.png" alt="brand-3">
+                <p>Otto</p>
+            </div>
+
+            <div class="brand-s4">
+                <img src="./Images/brand-4.png" alt="brand-4">
+                <p>Puma</p>
+            </div>
+
+            <div class="brand-s5">
+                <img src="./Images/brand-5.png" alt="brand-5">
+                <p>Louis Vuitton</p>
+            </div>
+
+            <div class="brand-s6">
+                <img src="./Images/brand-6.png" alt="brand-6">
+                <p>Pull&bear</p>
+            </div>
+
+            <div class="brand-s7">
+                <img src="./Images/brand-7.png" alt="brand-7">
+                <p>Zara</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Customer Experience Section -->
+
+    <section class="customer section">
+
+        <div class="cs-title">
+
+            <h1>We Provide Best Customer Experiences</h1>
+            <p>|| We ensure that our customer have the best shopping experience</p>
+
+        </div>
+
+        <div class="review">
+
+            <div class="review-1">
+                <i class="fa-regular fa-circle-check" style="color: #0f0f10;"></i>
+                <h3>Original Products</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+            </div>
+
+            <div class="review-2">
+                <i class="fa-regular fa-face-smile" style="color: #00060f;"></i>
+                <h3>Satisfaction Guarantee</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+            </div>
+
+            <div class="review-3">
+                <i class="fa-regular fa-calendar-check" style="color: #020a17;"></i>
+                <h3>New Arrival Everyday</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+            </div>
+
+            <div class="review-4" id="New Arrival">
+                <i class="fa-regular fa-truck" style="color: #000205;"></i>
+                <h3>Fast & Free Shipping</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, consequuntur.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- New Arrivals -->
+
+    <section class="new">
+
+        <div class="new-title">
+            <h1>New Arrivals</h1>
+        </div>
+
+        <div class="new-collection">
+
+            <div class="new-1">
+                <img src="./Images/new-1.png" alt="new-1">
+                <button>Shop Now &rarr;</button>
+            </div>
+
+            <div class="new-2">
+                <img src="./Images/new-2.png" alt="new-2">
+                <button>Shop Now &rarr;</button>
+            </div>
+
+            <div class="new-3">
+                <img src="./Images/new-3.png" alt="new-3">
+                <button>Shop Now &rarr;</button>
+            </div>
+
+            <div class="new-4" id="Most Wanted">
+                <img src="./Images/new-4.png" alt="new-4">
+                <button>Shop Now &rarr;</button>
+            </div>
+
+        </div>
+
+
+    </section>
+
+    <!-- Most Wanted section -->
+
+    <section class="most">
+
+        <div class="most-title">
+            <h1>Most Wanted</h1>
+        </div>
+
+
+
+        <div class="most-collection" id="slider">
+
+            <div class="most-1">
+                <img src="./Images/most-1.jpg" alt="most-1">
+                <p>sale</p>
+                <h2 class="heart">&#9825;</h2>
+            </div>
+
+            <div class="most-2">
+                <img src="./Images/most-2.jpg" alt="most-2">
+                <p>sale</p>
+                <h2 class="heart">&#9825;</h2>
+            </div>
+
+            <div class="most-3">
+                <img src="./Images/most-3.jpeg" alt="most-3">
+                <p>sale</p>
+                <h2 class="heart">&#9825;</h2>
+            </div>
+
+            <div class="most-4">
+                <img src="./Images/most-4.jpeg" alt="most-4">
+                <p>sale</p>
+                <h2 class="heart">&#9825;</h2>
+            </div>
+
+            <div class="most-5">
+                <img src="./Images/most-5.jpeg" alt="most-5">
+                <p>sale</p>
+                <h2 class="heart">&#9825;</h2>
+            </div>
+
+            <div class="most-6">
+                <img src="./Images/most-6.jpeg" alt="most-6">
+                <p>sale</p>
+                <h2 class="heart">&#9825;</h2>
+            </div>
+
+            <div class="most-7">
+                <img src="./Images/most-7.jpeg" alt="most-7">
+                <p>sale</p>
+                <h2 class="heart">&#9825;</h2>
+            </div>
+
+            <div class="most-8">
+                <img src="./Images/most-8.jpg" alt="most-8">
+                <p>sale</p>
+                <h2 class="heart">&#9825;</h2>
+            </div>
+
+            <div class="most-9">
+                <img src="./Images/most-9.jpeg" alt="most-9">
+                <p>sale</p>
+                <h2 class="heart">&#9825;</h2>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- offer box -->
+
+    <section class="offer">
+
+        <div class="offer-image">
+            <img src="./Images/offer.jpeg" alt="offer image">
+        </div>
+
+        <div class="offer-title">
+            <h1>Limited Offer</h1>
+            <p>35% OFF on this for the first 30 Customers</p>
+            <button>Shop Now &rarr;</button>
+        </div>
+    </section>
+
+    <!-- News section -->
+
+    <section class="news">
+
+        <div>
+            <h1>Join our News Letter</h1>
+            <p>Signup for our email newspaper to get exclusive discounts, updates, and more</p>
+            <input type="text">
+            <br>
+            <button>Subscribe &rarr;</button>
+        </div>
+    </section>
+
+    <!-- footer section -->
+
+    <section class="footer">
+
+        <div class="footer-title">
+            <h1>Nostra</h1>
+            <p>The Standard chunk of Lorem ipsum used since the 1500s is reprodused below for those interest</p>
+        </div>
+        <div class="footer-logo">
+            <img src="./Images/instagram.png" alt="instagram">
+            <img src="./Images/twitter.png" alt="twitter">
+            <img src="./Images/facebook.png" alt="facebook">
+        </div>
+
+        <div class="footer-end">
+            <p>@ 2025 Nostra.com</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

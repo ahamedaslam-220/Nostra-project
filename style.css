@@ -1,0 +1,809 @@
+body {
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    color: rgb(7, 7, 55);
+    display: flex;
+    justify-content: space-between;
+    padding-right: 25px;
+    padding-left: 25px;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    z-index: 1;
+}
+
+.navbar-s2 {
+    display: flex;
+    gap: 40px;
+}
+
+.navbar-s2 a {
+    text-decoration: none;
+    color: #1D232C;
+}
+
+.navbar-s2 a:hover {
+    text-decoration: underline;
+}
+
+.bar {
+    display: none;
+}
+
+.side-navbar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: fixed;
+    top: 0px;
+    left: -290px;
+    width: 250px;
+    height: 100%;
+    background-color: #1D232C;
+    padding: 20px;
+    transition: left 0.3s ease;
+}
+
+.side-navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.side-navbar a:hover {
+    text-decoration: underline;
+}
+
+.side-navbar p {
+    color: white;
+    position: absolute;
+    top: 5px;
+    right: 20px;
+    cursor: pointer;
+}
+
+.side-navbar.active {
+    left: 0px;
+}
+
+.silder {
+    position: relative;
+    align-items: center;
+
+
+}
+
+.slider-img {
+    margin-right: 25px;
+    margin-left: 25px;
+    display: flex;
+    height: 600px;
+    gap: 10px;
+}
+
+.slider-img img {
+    width: 100%;
+    height: 580px;
+
+
+
+}
+
+.slider-content_1 {
+    color: black;
+    position: absolute;
+    top: 50px;
+    left: 400px;
+    font-size: 30px;
+
+}
+
+.slider-content_2 {
+    position: absolute;
+    left: 300px;
+    top: 250px;
+    color: black;
+}
+
+.slider-content_2 p {
+    font-size: 20px;
+    margin-left: 40px;
+}
+
+.slider-content_2 button {
+    margin-left: 90px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+.left {
+    color: white;
+    font-size: 100px;
+    position: absolute;
+    top: 300px;
+    left: 50px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.right {
+    color: white;
+    font-size: 100px;
+    position: absolute;
+    top: 300px;
+    right: 50px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.brand {
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.brand-section {
+    display: flex;
+    gap: 40px;
+    text-align: center;
+    justify-content: center;
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.brand-s1 img,
+.brand-s2 img,
+.brand-s3 img,
+.brand-s4 img,
+.brand-s5 img,
+.brand-s6 img,
+.brand-s7 img {
+    height: 150px;
+    width: 170px;
+}
+
+.cs-title {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.review {
+    display: flex;
+    margin: 25px;
+    gap: 10px;
+}
+
+.review-1,
+.review-2,
+.review-3,
+.review-4 {
+    background-color: #dce7f7;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.new {
+    margin: 25px;
+}
+
+.new-collection {
+    gap: 150px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.new-1 {
+    position: relative;
+}
+
+.new-1 img {
+    border-radius: 10px;
+}
+
+.new-1 button {
+    position: absolute;
+    padding: 10px;
+    left: 50px;
+    top: 120px;
+
+}
+
+.new-2 {
+    position: relative;
+}
+
+.new-2 img {
+    border-radius: 10px;
+}
+
+.new-2 button {
+    position: absolute;
+    padding: 10px;
+    left: 50px;
+    top: 120px;
+
+}
+
+.new-3 {
+    position: relative;
+}
+
+.new-3 img {
+    border-radius: 10px;
+}
+
+.new-3 button {
+    position: absolute;
+    padding: 10px;
+    left: 50px;
+    top: 120px;
+
+}
+
+.new-4 {
+    position: relative;
+
+}
+
+.new-4 img {
+    border-radius: 10px;
+}
+
+.new-4 button {
+    position: absolute;
+    padding: 10px;
+    left: 50px;
+    top: 120px;
+
+}
+
+.new-1 button:hover,
+.new-2 button:hover,
+.new-3 button:hover,
+.new-4 button:hover {
+    cursor: pointer;
+}
+
+.most {
+    position: relative;
+    width: 100%;
+}
+
+.most-title {
+    margin: 25px;
+}
+
+.most-collection {
+    margin: 25px;
+    display: flex;
+    gap: 20px;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+
+}
+
+.most-1,
+.most-2,
+.most-3,
+.most-4,
+.most-5,
+.most-6,
+.most-7,
+.most-8,
+.most-9 {
+    position: relative;
+}
+
+.most-1 p,
+.most-2 p,
+.most-3 p,
+.most-4 p,
+.most-5 p,
+.most-6 p,
+.most-7 p,
+.most-8 p,
+.most-9 p {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    left: 10px;
+}
+
+.most-1 h2,
+.most-2 h2,
+.most-3 h2,
+.most-4 h2,
+.most-5 h2,
+.most-6 h2,
+.most-7 h2,
+.most-8 h2,
+.most-9 h2 {
+    position: absolute;
+    top: 160px;
+    right: 10px;
+    font-size: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.most-1 img,
+.most-2 img,
+.most-3 img,
+.most-4 img,
+.most-5 img,
+.most-6 img,
+.most-7 img,
+.most-8 img,
+.most-9 img {
+    height: 250px;
+    width: 200px;
+}
+
+.offer {
+    height: 300px;
+    width: 97%;
+    background-color: #1D232C;
+    margin: 25px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.offer-image img {
+    margin-top: 20px;
+    height: 260px;
+    width: 500px;
+}
+
+.offer-title {
+    font-size: 28px;
+    margin-right: 150px;
+}
+
+.offer-title button {
+    cursor: pointer;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.news {
+    display: flex;
+    justify-content: center;
+    font-size: 28px;
+    padding: 0px;
+}
+
+.news h1 {
+    margin-left: 300px;
+}
+
+.news input {
+    width: 95%;
+    padding: 10px;
+    margin-left: 20px;
+    border: solid black 1px;
+}
+
+.news button {
+    margin-left: 500px;
+    margin-top: 15px;
+    background-color: #1D232C;
+    color: white;
+    width: 150px;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.footer {
+    margin: 25px;
+    background-color: #1D232C;
+    color: white;
+    height: 350px;
+    width: 93%;
+    font-size: 28px;
+    padding: 30px;
+}
+
+.footer-logo {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-logo img {
+    height: 30px;
+    width: 30px;
+}
+
+/* collection page */
+.middle {
+    display: flex;
+    margin: 25px;
+    padding: 0px;
+}
+
+.collection-title {
+    flex-basis: 25%;
+    position: relative;
+}
+
+.collection-list {
+    flex-basis: 75%;
+    position: relative;
+    border-left: solid black 3px;
+    padding: 30px;
+}
+
+.collection-search {
+    border: solid black 1px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.collection-search i {
+    cursor: pointer;
+}
+
+.collection-search input {
+    width: 75%;
+    border: none;
+}
+
+.collection-search input:focus {
+    border: none;
+    outline: none;
+}
+
+.Products {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 30px;
+    gap: 100px;
+
+
+}
+
+.Products img {
+    height: 250px;
+    width: 200px;
+}
+
+/* contact form */
+
+.contact {
+    height: 550px;
+    width: 800px;
+    background-color: #1D232C;
+    color: white;
+    padding: 30px;
+    font-size: 24px;
+    margin: 25px;
+    margin-left: 320px;
+    border-radius: 10px;
+}
+
+.contact input {
+    width: 75%;
+    padding: 10px;
+    border: none;
+}
+
+.contact input:focus {
+    border: none;
+    outline: none;
+}
+
+.contact button {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    width: 120px;
+    cursor: pointer;
+}
+
+/* Tab users */
+@media screen and (max-width:800px) {
+    body {
+        font-size: 12px;
+    }
+
+    .navbar {
+        width: 93%;
+
+    }
+
+    .navbar-s2 {
+        display: none;
+    }
+
+    .bar {
+        display: block;
+        cursor: pointer;
+    }
+
+    .silder {
+        margin: 10px;
+    }
+
+    .slider-img {
+        position: relative;
+        height: 400px;
+    }
+
+    .slider-img img {
+        height: 400px;
+    }
+
+    .slider-content_1 {
+        font-size: 14px;
+        left: 250px;
+    }
+
+    .slider-content_2 {
+        left: 50px;
+        top: 170px;
+    }
+
+    .slider-content_2 p {
+        font-size: 12px;
+        margin-left: 80px;
+
+    }
+
+    .slider-content_2 button {
+        font-size: 12px;
+    }
+
+    .left {
+        font-size: 55px;
+        top: 170px;
+        left: 10px;
+        color: #ffc107;
+    }
+
+    .right {
+        font-size: 55px;
+        top: 170px;
+        right: 10px;
+        color: #ffc107;
+    }
+
+    .brand {
+        margin: 10px;
+
+    }
+
+    .brand-section {
+        overflow-x: scroll;
+        scroll-behavior: smooth;
+        margin: 0px;
+    }
+
+    .brand-section img {
+        height: 100px;
+        width: 100px;
+
+    }
+
+    .customer section {
+        margin: 10px;
+    }
+
+    .cs-title {
+        margin: 10px;
+    }
+
+    .review {
+        margin: 10px;
+    }
+
+    .new {
+        margin: 10px;
+    }
+
+    .new-collection {
+        width: 97%;
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        margin: 0px;
+        padding: 0px;
+        gap: 70px;
+
+    }
+
+    .new-collection img {
+        height: 200px;
+        width: 200px;
+
+    }
+
+    .new-collection button {
+        padding: 5px;
+        top: 100px;
+    }
+
+    .most {
+        margin: 0px;
+    }
+
+
+    .offer {
+        margin: 10px;
+    }
+
+    .offer-image img {
+        height: 250px;
+        width: 400px;
+        margin: 20px;
+    }
+
+    .offer-title {
+        font-size: 16px;
+        margin: 0px;
+    }
+
+    .offer-title h1 {
+        margin-top: 50px;
+    }
+
+    .offer-title p {
+        margin-top: 20px;
+    }
+
+    .offer-title button {
+        margin-top: 10px;
+        padding: 10px;
+    }
+
+    .news {
+        font-size: 14px;
+        margin: 10px;
+
+    }
+
+    .news h1 {
+        margin-left: 230px;
+    }
+
+    .news p {
+        margin-left: 40px;
+    }
+
+    .news button {
+        margin-left: 250px;
+    }
+
+    .footer {
+        margin: 10px;
+        width: 90%;
+        height: 200px;
+        font-size: 14px;
+    }
+
+    /* collection page */
+    .Products{
+       
+        gap: 30px;
+    }
+
+    /* contact page */
+
+    .contact {
+        width: 90%;
+        margin-left: 10px;
+    }
+
+}
+
+/* mobile users */
+@media screen and (max-width:480px) {
+    body {
+        padding: 0px;
+        margin: 0px;
+        font-size: 12px;
+    }
+
+    .navbar {
+        background-color: white;
+        width: 480px;
+        margin: 0px;
+        padding-left: 0px;
+    }
+
+    .navbar-s1 {
+        padding-left: 20px;
+    }
+
+    .slider {
+        margin: 5px;
+        padding: 0px;
+        width: 480px;
+
+    }
+
+    .slider-img {
+        margin: 5px;
+        padding: 0px;
+        width: 470px;
+
+    }
+
+    .slider-img img {
+        margin: 0px;
+        width: 470px;
+        padding: 0px;
+    }
+
+    .slider-content_1 {
+        left: 80px;
+    }
+
+    .slider-content_2 {
+        left: -10px;
+    }
+
+    .review {
+        width: 480px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .new {
+        width: 480px;
+    }
+
+    .new-collection {
+        gap: 10px;
+    }
+    .offer{
+        width: 480px;
+
+    }
+    .offer-image img{
+        height: 270px;
+        width: 300px;
+    }
+    .offer-title{
+        font-size: 12px;
+    }
+.news h1{
+    margin-left: 130px;
+}
+.news button{
+    margin-left: 180px;
+}
+.footer{
+    width: 430px;
+}
+
+
+}
